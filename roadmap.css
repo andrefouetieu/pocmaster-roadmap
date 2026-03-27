@@ -1,0 +1,397 @@
+/* ==================== Roadmap-specific Styles ==================== */
+
+.roadmap-header {
+  width: 100%;
+  max-width: 1000px;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 10;
+}
+
+.btn-back {
+  display: inline-block;
+  color: var(--accent-blue);
+  text-decoration: none;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.btn-back:hover {
+  color: var(--accent-cyan);
+  text-decoration: underline;
+}
+
+.roadmap-title-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.roadmap-title {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+
+.roadmap-subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+/* ==================== Timeline Layout ==================== */
+.roadmap-timeline {
+  width: 100%;
+  max-width: 1000px;
+  position: relative;
+}
+
+.roadmap-timeline::before {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--accent-blue), var(--accent-cyan));
+  opacity: 0.6;
+}
+
+/* ==================== Timeline Section ==================== */
+.timeline-section {
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-left: 60px;
+  animation: slideIn 0.4s ease-out forwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.timeline-section:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.timeline-section:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.timeline-section:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.timeline-section:nth-child(4) {
+  animation-delay: 0.25s;
+}
+.timeline-section:nth-child(5) {
+  animation-delay: 0.3s;
+}
+.timeline-section:nth-child(6) {
+  animation-delay: 0.35s;
+}
+.timeline-section:nth-child(7) {
+  animation-delay: 0.4s;
+}
+.timeline-section:nth-child(8) {
+  animation-delay: 0.45s;
+}
+
+.section-indicator {
+  position: absolute;
+  left: -40px;
+  top: 6px;
+}
+
+.section-dot {
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+  border-radius: 50%;
+  box-shadow: 0 0 16px rgba(255, 140, 66, 0.5);
+}
+
+/* ==================== Section Header ==================== */
+.section-header {
+  background: var(--primary-surface);
+  border: 2px solid var(--primary-border);
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.section-header:hover {
+  background: var(--primary-bg);
+  border-color: var(--accent-blue);
+  box-shadow: 0 6px 16px rgba(255, 140, 66, 0.15);
+}
+
+.section-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  flex: 1;
+  text-align: left;
+  letter-spacing: 0.3px;
+}
+
+.section-toggle {
+  font-size: 1.2rem;
+  color: var(--accent-blue);
+  transition: transform 0.3s ease;
+  margin-left: 1rem;
+}
+
+.btn-mark-done {
+  background: none;
+  border: 2px solid var(--accent-blue);
+  color: var(--accent-blue);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0.5rem;
+}
+
+.btn-mark-done:hover {
+  background: var(--accent-blue);
+  color: var(--primary-dark);
+}
+
+.btn-mark-done.marked {
+  background: var(--status-done);
+  border-color: var(--status-done);
+  color: white;
+}
+
+.section-header.completed .section-dot {
+  background: var(--status-done);
+  box-shadow: 0 0 16px rgba(16, 185, 129, 0.4);
+}
+
+.section-header.in-progress .section-dot {
+  background: var(--status-progress);
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.4);
+}
+
+.section-badge {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--status-progress);
+  background: rgba(245, 158, 11, 0.15);
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  margin-left: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ==================== Section Content ==================== */
+.section-content {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+  max-height: 1000px;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+  opacity: 1;
+}
+
+.section-content.collapsed {
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ==================== Subsection ==================== */
+.subsection {
+  background: rgba(255, 140, 66, 0.03);
+  border-left: 3px solid var(--accent-blue);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.subsection-header {
+  background: rgba(255, 140, 66, 0.06);
+  padding: 0.75rem 1.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.subsection-header:hover {
+  background: rgba(255, 107, 53, 0.1);
+}
+
+.subsection-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+/* ==================== Item Status Indicators ==================== */
+.item-status {
+  font-size: 1.4rem;
+  min-width: 20px;
+  text-align: center;
+}
+
+.item-status.done {
+  color: var(--status-done);
+}
+
+.item-status.progress {
+  color: var(--status-progress);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.item-status.not-started {
+  color: var(--status-not-started);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* ==================== Item Details ==================== */
+.item-details {
+  max-height: 200px;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  opacity: 1;
+}
+
+.item-details.collapsed {
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.item-details p {
+  padding: 0 1.25rem 1rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* ==================== Roadmap Footer ==================== */
+.roadmap-footer {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.btn-footer {
+  display: inline-block;
+  color: var(--accent-blue);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.btn-footer:hover {
+  color: var(--accent-cyan);
+  text-decoration: underline;
+}
+
+/* ==================== Responsive Design ==================== */
+@media (max-width: 768px) {
+  .roadmap-timeline::before {
+    left: 12px;
+  }
+
+  .timeline-section {
+    padding-left: 50px;
+  }
+
+  .section-indicator {
+    left: -32px;
+  }
+
+  .section-dot {
+    width: 12px;
+    height: 12px;
+  }
+
+  .roadmap-title {
+    font-size: 1.8rem;
+  }
+
+  .roadmap-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .section-title {
+    font-size: 1rem;
+  }
+
+  .subsection-title {
+    font-size: 0.9rem;
+  }
+
+  .section-header {
+    padding: 1rem 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .roadmap-timeline::before {
+    left: 10px;
+  }
+
+  .timeline-section {
+    padding-left: 40px;
+  }
+
+  .section-indicator {
+    left: -26px;
+  }
+
+  .roadmap-title {
+    font-size: 1.5rem;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .section-toggle {
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+  }
+
+  .item-status {
+    font-size: 1.2rem;
+  }
+}

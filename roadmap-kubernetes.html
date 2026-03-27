@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kubernetes Roadmap — PocMaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="roadmap.css">
+</head>
+<body>
+  <div class="app">
+    <section class="screen screen-roadmap" id="screen-roadmap">
+      <div class="roadmap-header">
+        <a href="index.html" class="btn-back">← Retour à l'accueil</a>
+        <div class="roadmap-title-section">
+          <h1 class="roadmap-title">☸️ Kubernetes Roadmap</h1>
+          <p class="roadmap-subtitle">Spring Demo · Infra OpenStack · GitOps · Istio</p>
+        </div>
+      </div>
+
+      <div class="roadmap-timeline">
+        <!-- Section 1: Demo Spring Projet -->
+        <div class="timeline-section">
+          <div class="section-header completed" data-section="0">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">1. Demo Spring Projet</h2>
+            <button class="btn-mark-done marked" data-section="0" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="0">
+            <div class="subsection">
+              <div class="subsection-header" data-item="0-0">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Développer</h3>
+              </div>
+              <div class="item-details" data-item="0-0">
+                <p>Créer une application Spring de démonstration avec les configurations de base.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="0-1">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Déployer les images sur Docker Hub (repo privé)</h3>
+              </div>
+              <div class="item-details" data-item="0-1">
+                <p>Construire et pousser les images Docker vers le registre privé.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Infra OpenStack (Terraform) -->
+        <div class="timeline-section">
+          <div class="section-header completed" data-section="1">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">2. Infra OpenStack (Terraform)</h2>
+            <button class="btn-mark-done marked" data-section="1" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="1">
+            <div class="subsection">
+              <div class="subsection-header" data-item="1-0">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Infra Platform (K8s installé)</h3>
+              </div>
+              <div class="item-details" data-item="1-0">
+                <p>Configurer l'infrastructure de plate-forme avec Kubernetes installé via Terraform.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="1-1">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Infra App (K8s installé)</h3>
+              </div>
+              <div class="item-details" data-item="1-1">
+                <p>Configurer l'infrastructure d'application avec Kubernetes installé.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 3: Déployer le projet demo Spring -->
+        <div class="timeline-section">
+          <div class="section-header completed" data-section="2">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">3. Déployer le projet demo Spring</h2>
+            <button class="btn-mark-done marked" data-section="2" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="2">
+            <div class="subsection">
+              <div class="subsection-header" data-item="2-0">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">K8s natif avec Kustomize</h3>
+              </div>
+              <div class="item-details" data-item="2-0">
+                <p>Utiliser Kustomize pour gérer les manifests Kubernetes de manière déclarative.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="2-1">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">K8s avec Helm Chart</h3>
+              </div>
+              <div class="item-details" data-item="2-1">
+                <p>Déployer via Helm Charts pour une meilleure réutilisabilité et gestion des versions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 4: Vault - K8s -->
+        <div class="timeline-section">
+          <div class="section-header completed" data-section="3">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">4. Vault - K8s</h2>
+            <button class="btn-mark-done marked" data-section="3" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="3">
+            <div class="subsection">
+              <div class="subsection-header" data-item="3-0">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Configurer Vault sur infra_platform</h3>
+              </div>
+              <div class="item-details" data-item="3-0">
+                <p>Mettre en place Vault en tant que gestionnaire de secrets sur la plateforme d'infrastructure.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="3-1">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Dans infra_app faire communiquer avec Vault depuis infra_plateforme</h3>
+              </div>
+              <div class="item-details" data-item="3-1">
+                <p>Établir la communication sécurisée entre l'infra d'application et Vault sur la plateforme.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 5: Rebuilder le projet de démo -->
+        <div class="timeline-section">
+          <div class="section-header completed" data-section="4">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">5. Rebuilder le projet de démo</h2>
+            <button class="btn-mark-done marked" data-section="4" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="4">
+            <div class="subsection">
+              <div class="subsection-header" data-item="4-0">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Ajouter les secrets</h3>
+              </div>
+              <div class="item-details" data-item="4-0">
+                <p>Intégrer la gestion des secrets dans l'application via Vault.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="4-1">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Mettre à jour les images</h3>
+              </div>
+              <div class="item-details" data-item="4-1">
+                <p>Reconstruire et mettre à jour les images Docker avec les nouvelles configurations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 6: Déploiement Spring + K8s + Vault -->
+        <div class="timeline-section">
+          <div class="section-header completed" data-section="5">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">6. Déploiement Spring + K8s + Vault</h2>
+            <button class="btn-mark-done marked" data-section="5" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="5">
+            <div class="subsection">
+              <div class="subsection-header" data-item="5-0">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Option A : Vault Agent Injector (sidecar)</h3>
+              </div>
+              <div class="item-details" data-item="5-0">
+                <p>Utiliser l'injecteur d'agent Vault pour injecter les secrets en tant que sidecar dans les pods.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="5-1">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Option B : Spring Cloud Vault (native app)</h3>
+              </div>
+              <div class="item-details" data-item="5-1">
+                <p>Intégrer Spring Cloud Vault directement dans l'application pour une gestion native des secrets.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="5-2">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Option C : ESO + Reloader (infra)</h3>
+              </div>
+              <div class="item-details" data-item="5-2">
+                <p>Utiliser External Secrets Operator avec Reloader pour une approche infrastructure-first.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 7: Mongo -->
+        <div class="timeline-section">
+          <div class="section-header completed" data-section="6">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">7. Mongo</h2>
+            <button class="btn-mark-done marked" data-section="6" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="6">
+            <div class="subsection">
+              <div class="subsection-header" data-item="6-0">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Déployer MongoDB sur le cluster Kubernetes</h3>
+              </div>
+              <div class="item-details" data-item="6-0">
+                <p>Mettre en place MongoDB en tant que base de données NoSQL sur l'infrastructure Kubernetes.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="6-1">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Configurer la persistance et la haute disponibilité</h3>
+              </div>
+              <div class="item-details" data-item="6-1">
+                <p>Configurer les volumes persistants et l'architecture pour garantir la disponibilité des données.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="6-2">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Connecter l'application Spring à MongoDB</h3>
+              </div>
+              <div class="item-details" data-item="6-2">
+                <p>Intégrer Spring Data MongoDB dans l'application de démonstration.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 8: GitOps avec ArgoCD -->
+        <div class="timeline-section">
+          <div class="section-header completed" data-section="7">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">8. GitOps avec ArgoCD</h2>
+            <button class="btn-mark-done marked" data-section="7" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="7">
+            <div class="subsection">
+              <div class="subsection-header" data-item="7-0">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Installer ArgoCD sur la plateforme</h3>
+              </div>
+              <div class="item-details" data-item="7-0">
+                <p>Mettre en place ArgoCD comme système de déploiement continu basé sur Git.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="7-1">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Configurer les applications pour ArgoCD</h3>
+              </div>
+              <div class="item-details" data-item="7-1">
+                <p>Créer les manifests et configurations ArgoCD pour le déploiement du projet.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="7-2">
+                <div class="item-status done">●</div>
+                <h3 class="subsection-title">Monitoring et synchronisation</h3>
+              </div>
+              <div class="item-details" data-item="7-2">
+                <p>Mettre en place le monitoring et la synchronisation automatique des déploiements.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 9: Observabilité -->
+        <div class="timeline-section">
+          <div class="section-header in-progress" data-section="8">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">9. Observabilité <span class="section-badge">En cours</span></h2>
+            <button class="btn-mark-done" data-section="8" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="8">
+            <div class="subsection">
+              <div class="subsection-header" data-item="8-0">
+                <div class="item-status progress">◐</div>
+                <h3 class="subsection-title">Installer Prometheus</h3>
+              </div>
+              <div class="item-details" data-item="8-0">
+                <p>Mettre en place Prometheus pour la collecte et le stockage des métriques de performance.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="8-1">
+                <div class="item-status progress">◐</div>
+                <h3 class="subsection-title">Configurer Grafana pour les dashboards</h3>
+              </div>
+              <div class="item-details" data-item="8-1">
+                <p>Créer des dashboards Grafana pour visualiser les métriques en temps réel.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="8-2">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Intégrer les alertes (AlertManager)</h3>
+              </div>
+              <div class="item-details" data-item="8-2">
+                <p>Configurer AlertManager pour les notifications et règles d'alerte automatiques.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="8-3">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Collecte des logs avec Grafana Loki + Promtail</h3>
+              </div>
+              <div class="item-details" data-item="8-3">
+                <p>Installer Loki et Promtail pour centraliser les logs : plus simple qu'ELK, natif avec Grafana, open source et léger.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 10: Télémétrie -->
+        <div class="timeline-section">
+          <div class="section-header" data-section="9">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">10. Télémétrie</h2>
+            <button class="btn-mark-done" data-section="9" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="9">
+            <div class="subsection">
+              <div class="subsection-header" data-item="9-0">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Installer OpenTelemetry Collector</h3>
+              </div>
+              <div class="item-details" data-item="9-0">
+                <p>Mettre en place le collector OpenTelemetry pour la collecte de traces distribuées.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="9-1">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Configurer Jaeger pour les traces</h3>
+              </div>
+              <div class="item-details" data-item="9-1">
+                <p>Installer et configurer Jaeger pour visualiser les traces distribuées entre services.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="9-2">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Instrumenter l'application Spring</h3>
+              </div>
+              <div class="item-details" data-item="9-2">
+                <p>Ajouter les bibliothèques OpenTelemetry à Spring pour l'instrumentation automatique.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="9-3">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Configurer les exporteurs OTLP</h3>
+              </div>
+              <div class="item-details" data-item="9-3">
+                <p>Configurer les exporteurs OTLP pour envoyer les traces et métriques au backend.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="9-4">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Correlation IDs et context propagation</h3>
+              </div>
+              <div class="item-details" data-item="9-4">
+                <p>Implémenter la propagation de contexte pour tracer les requêtes à travers tous les services.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 11: Istio -->
+        <div class="timeline-section">
+          <div class="section-header" data-section="10">
+            <div class="section-indicator">
+              <div class="section-dot"></div>
+            </div>
+            <h2 class="section-title">11. Istio</h2>
+            <button class="btn-mark-done" data-section="10" title="Marquer comme terminé">✓</button>
+            <div class="section-toggle">▼</div>
+          </div>
+          <div class="section-content" data-section="10">
+            <div class="subsection">
+              <div class="subsection-header" data-item="10-0">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Installer Istio sur la plateforme</h3>
+              </div>
+              <div class="item-details" data-item="10-0">
+                <p>Installer et configurer Istio en tant que service mesh pour la gestion du trafic et de la sécurité.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="10-1">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Configurer le trafic et les policies</h3>
+              </div>
+              <div class="item-details" data-item="10-1">
+                <p>Mettre en place les VirtualServices, DestinationRules et policies de sécurité.</p>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" data-item="10-2">
+                <div class="item-status not-started">○</div>
+                <h3 class="subsection-title">Observabilité avec Kiali</h3>
+              </div>
+              <div class="item-details" data-item="10-2">
+                <p>Intégrer Kiali pour visualiser et monitorer le service mesh.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="roadmap-footer">
+        <a href="index.html" class="btn-footer">← Retour à l'accueil</a>
+      </div>
+    </section>
+  </div>
+
+  <script src="roadmap.js"></script>
+</body>
+</html>
